@@ -1,0 +1,71 @@
+{
+  "name": "dsh-onebot11-qqbridge",
+  "version": "0.0.13",
+  "description": "DSH 的 QQ 协议端：无头 QQ 内核 + OneBot 11（HTTP/WebSocket），自动探测内核与 Node",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.11",
+    "dsh": ">=0.2.0"
+  },
+  "bin": {
+    "qqbridge": "./src/cli.js"
+  },
+  "exports": {
+    ".": "./plugin/index.js",
+    "./lib": "./src/index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./bridge": "./src/bridge/server.js",
+    "./launcher": "./src/launcher/patch.js",
+    "./onebot": "./src/onebot/server.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  },
+  "files": [
+    "src",
+    "plugin",
+    "client.js",
+    "docs",
+    "locale",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node src/cli.js run",
+    "start:fake": "node src/cli.js run --fake",
+    "core": "node src/cli.js core",
+    "doctor": "node src/cli.js doctor",
+    "surface": "node src/cli.js surface",
+    "diff": "node src/cli.js diff",
+    "check": "node src/cli.js check",
+    "test": "node --test --test-isolation=none --test-timeout=15000 \"test/*.test.js\"",
+    "test:isolated": "node --test test/"
+  },
+  "keywords": [
+    "qq",
+    "qqnt",
+    "onebot",
+    "onebot11",
+    "protocol",
+    "bot",
+    "dsh-plugin"
+  ],
+  "dependencies": {
+    "qrcode-terminal": "^0.12.0",
+    "ws": "^8.23.1"
+  },
+  "author": "DeepSeek v4.1 Flash"
+}

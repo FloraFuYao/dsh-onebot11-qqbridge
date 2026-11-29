@@ -1,0 +1,35 @@
+{
+  "bridge": {
+    "host": "127.0.0.1",
+    "port": 6700,
+    "token": "换成一串随机字符"
+  },
+  "onebot": {
+    "http": {
+      "enabled": true,
+      "host": "127.0.0.1",
+      "port": 6701,
+      "token": ""
+    },
+    "ws": {
+      "enabled": true,
+      "host": "127.0.0.1",
+      "port": 6702,
+      "path": "/",
+      "token": "",
+      "heartbeatMs": 30000
+    },
+    "reverse": {
+      "enabled": false,
+      "url": "",
+      "token": "",
+      "reconnectMs": 3000
+    }
+  },
+  "qq": {
+    "appDir": ""
+  },
+  "log": {
+    "level": "info"
+  }
+}

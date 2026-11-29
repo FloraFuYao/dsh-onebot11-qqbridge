@@ -1,0 +1,13 @@
+# 把 qqbridge 装成 DSH 插件时插入的一行。
+# 行 id 必须唯一；name 指向本包的 ./plugin 导出。
+- insert:
+    - id: qqbridge-core
+      name: dsh-onebot11-qqbridge
+      config:
+        # 必填：QQ 安装目录下的 wrapper.node
+        wrapperPath: ''
+        # 可选：数据目录、OneBot HTTP 端口、是否随宿主自动启动
+        dataDir: ''
+        httpPort: 6700
+        autoStart: false
+

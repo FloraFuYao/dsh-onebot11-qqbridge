@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "QQ 协议端",
+    "description": "无头 QQ 内核 + OneBot 11（HTTP/WebSocket）：卡片里启动内核、扫码登录，自动探测内核与 Node。",
+    "detail": "docs/DETAIL.md"
+  }
+}

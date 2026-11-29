@@ -1,0 +1,12 @@
+node_modules/
+.scratch/
+.tools/
+release/
+.qqcore/
+*.tgz
+*.log
+qqbridge.config.json
+.qqbridge/
+coverage/
+.DS_Store
+Thumbs.db

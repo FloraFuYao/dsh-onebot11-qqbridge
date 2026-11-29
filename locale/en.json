@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "QQ endpoint",
+    "description": "Headless QQ kernel + OneBot 11 (HTTP/WebSocket): start it from the card, scan a QR code, with kernel and Node auto-detection.",
+    "detail": "docs/DETAIL.md"
+  }
+}

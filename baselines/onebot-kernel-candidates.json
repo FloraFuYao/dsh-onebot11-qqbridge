@@ -1,0 +1,1562 @@
+[
+  {
+    "action": "get_login_info",
+    "candidates": [
+      {
+        "className": "NodeIKernelProfileService",
+        "method": "modifySelfProfile",
+        "score": 6
+      },
+      {
+        "className": "NodeIKernelLoginService",
+        "method": "getLoginMiscData",
+        "score": 5
+      },
+      {
+        "className": "NodeIKernelLoginService",
+        "method": "getLoginList",
+        "score": 5
+      }
+    ]
+  },
+  {
+    "action": "get_status",
+    "candidates": [
+      {
+        "className": "NodeIQQNTWrapperSession",
+        "method": "getOnlineStatusService",
+        "score": 8
+      },
+      {
+        "className": "NodeIKernelMsgService",
+        "method": "getOnlineStatusSmallIconBasePath",
+        "score": 8
+      },
+      {
+        "className": "NodeIKernelMsgService",
+        "method": "getOnlineStatusSmallIconFileNameByUrl",
+        "score": 8
+      }
+    ]
+  },
+  {
+    "action": "get_version_info",
+    "candidates": [
+      {
+        "className": "NodeQQNTWrapperUtil",
+        "method": "getNvidiaDriverVersion",
+        "score": 5
+      },
+      {
+        "className": "NodeIKernelGroupService",
+        "method": "getGroupDBVersion",
+        "score": 4
+      },
+      {
+        "className": "NodeIKernelBuddyService",
+        "method": "isNewBuddylistVersion",
+        "score": 4
+      }
+    ]
+  },
+  {
+    "action": "get_self_info",
+    "candidates": [
+      {
+        "className": "NodeIQQNTWrapperEngine",
+        "method": "getDeviceInfo",
+        "score": 2
+      },
+      {
+        "className": "NodeIKernelUnifySearchService",
+        "method": "getSearchAppendingInfo",
+        "score": 2
+      },
+      {
+        "className": "NodeIKernelAddBuddyService",
+        "method": "getSmartInfo",
+        "score": 2
+      }
+    ]
+  },
+  {
+    "action": "can_send_image",
+    "candidates": [
+      {
+        "className": "NodeIKernelEmojiService",
+        "method": "checkImage",
+        "score": 4
+      },
+      {
+        "className": "NodeIKernelSkinService",
+        "method": "getThemeInfoFromImage",
+        "score": 4
+      },
+      {
+        "className": "NodeIKernelSkinService",
+        "method": "uploadImage",
+        "score": 4
+      }
+    ]
+  },
+  {
+    "action": "can_send_record",
+    "candidates": [
+      {
+        "className": "NodeIKernelMsgService",
+        "method": "addLocalTofuRecordMsg",
+        "score": 4
+      },
+      {
+        "className": "NodeIKernelMsgService",
+        "method": "addLocalRecordMsg",
+        "score": 4
+      },
+      {
+        "className": "NodeIKernelMsgService",
+        "method": "addLocalRecordMsgWithExtInfos",
+        "score": 4
+      }
+    ]
+  },
+  {
+    "action": "get_cookies",
+    "candidates": [
+      {
+        "className": "NodeIKernelGuildService",
+        "method": "fetchMemberListWithRoleCookie",
+        "score": 3
+      },
+      {
+        "className": "NodeIQQNTWrapperEngine",
+        "method": "getThirdPartySigService",
+        "score": 1
+      },
+      {
+        "className": "NodeIQQNTWrapperEngine",
+        "method": "getECDHService",
+        "score": 1
+      }
+    ]
+  },
+  {
+    "action": "get_csrf_token",
+    "candidates": [
+      {
+        "className": "NodeIKernelThirdPartySigService",
+        "method": "getPT4tokenByUin",
+        "score": 4
+      },
+      {
+        "className": "NodeIKernelMsgService",
+        "method": "setToken",
+        "score": 4
+      },
+      {
+        "className": "NodeIKernelMsgService",
+        "method": "setTokenForMqq",
+        "score": 4
+      }
+    ]
+  },
+  {
+    "action": "send_private_msg",
+    "candidates": [
+      {
+        "className": "NodeIKernelMsgService",
+        "method": "sendMsg",
+        "score": 8
+      },
+      {
+        "className": "NodeIKernelMsgService",
+        "method": "addSendMsg",
+        "score": 8
+      },
+      {
+        "className": "NodeIKernelMsgService",
+        "method": "cancelSendMsg",
+        "score": 8
+      }
+    ]
+  },
+  {
+    "action": "send_group_msg",
+    "candidates": [
+      {
+        "className": "NodeIKernelMsgService",
+        "method": "sendMsg",
+        "score": 5
+      },
+      {
+        "className": "NodeIKernelMsgService",
+        "method": "addSendMsg",
+        "score": 5
+      },
+      {
+        "className": "NodeIKernelMsgService",
+        "method": "cancelSendMsg",
+        "score": 5
+      }
+    ]
+  },
+  {
+    "action": "send_msg",
+    "candidates": [
+      {
+        "className": "NodeIKernelMsgService",
+        "method": "sendMsg",
+        "score": 5
+      },
+      {
+        "className": "NodeIKernelMsgService",
+        "method": "addSendMsg",
+        "score": 5
+      },
+      {
+        "className": "NodeIKernelMsgService",
+        "method": "cancelSendMsg",
+        "score": 5
+      }
+    ]
+  },
+  {
+    "action": "get_msg",
+    "candidates": [
+      {
+        "className": "NodeIKernelMsgService",
+        "method": "getSingleMsg",
+        "score": 8
+      },
+      {
+        "className": "NodeIQQNTWrapperSession",
+        "method": "getMsgService",
+        "score": 5
+      },
+      {
+        "className": "NodeIQQNTWrapperSession",
+        "method": "getGuildMsgService",
+        "score": 5
+      }
+    ]
+  },
+  {
+    "action": "delete_msg",
+    "candidates": [
+      {
+        "className": "NodeIKernelGProGuildMsgService",
+        "method": "deleteRecallMsg",
+        "score": 9
+      },
+      {
+        "className": "NodeIKernelGProGuildMsgService",
+        "method": "deleteRecallMsgForLocal",
+        "score": 9
+      },
+      {
+        "className": "NodeIKernelMsgService",
+        "method": "deleteMsg",
+        "score": 6
+      }
+    ]
+  },
+  {
+    "action": "get_forward_msg",
+    "candidates": [
+      {
+        "className": "NodeIKernelMsgService",
+        "method": "multiForwardMsg",
+        "score": 8
+      },
+      {
+        "className": "NodeIKernelMsgService",
+        "method": "multiForwardMsgWithComment",
+        "score": 8
+      },
+      {
+        "className": "NodeIKernelMsgService",
+        "method": "buildMultiForwardMsg",
+        "score": 8
+      }
+    ]
+  },
+  {
+    "action": "send_like",
+    "candidates": [
+      {
+        "className": "NodeIQQNTWrapperSession",
+        "method": "getProfileLikeService",
+        "score": 4
+      },
+      {
+        "className": "NodeIKernelPersonalAlbumService",
+        "method": "doLike",
+        "score": 4
+      },
+      {
+        "className": "NodeIKernelPersonalAlbumService",
+        "method": "unLike",
+        "score": 4
+      }
+    ]
+  },
+  {
+    "action": "mark_msg_as_read",
+    "candidates": [
+      {
+        "className": "NodeIKernelGuildMsgService",
+        "method": "setGroupGuildMsgRead",
+        "score": 5
+      },
+      {
+        "className": "NodeIKernelGuildMsgService",
+        "method": "setAllGuildMsgRead",
+        "score": 5
+      },
+      {
+        "className": "NodeIKernelRecentContactService",
+        "method": "setAllGameMsgRead",
+        "score": 5
+      }
+    ]
+  },
+  {
+    "action": "set_msg_emoji_like",
+    "candidates": [
+      {
+        "className": "NodeIKernelMsgService",
+        "method": "setMsgEmojiLikes",
+        "score": 6
+      },
+      {
+        "className": "NodeIKernelMsgService",
+        "method": "setMsgEmojiLikesForRole",
+        "score": 6
+      },
+      {
+        "className": "NodeIKernelMsgService",
+        "method": "getMsgEmojiLikesList",
+        "score": 5
+      }
+    ]
+  },
+  {
+    "action": "get_friend_list",
+    "candidates": [
+      {
+        "className": "NodeIKernelBuddyService",
+        "method": "getAddFriendBlockedList",
+        "score": 6
+      },
+      {
+        "className": "NodeIKernelBuddyService",
+        "method": "getBuddyList",
+        "score": 5
+      },
+      {
+        "className": "NodeIKernelBuddyService",
+        "method": "getAddFriendBlockedRedPoint",
+        "score": 5
+      }
+    ]
+  },
+  {
+    "action": "get_stranger_info",
+    "candidates": [
+      {
+        "className": "NodeIKernelProfileLikeService",
+        "method": "getProfileLikeScidResourceInfo",
+        "score": 5
+      },
+      {
+        "className": "NodeIKernelProfileService",
+        "method": "getLocalStrangerRemark",
+        "score": 5
+      },
+      {
+        "className": "NodeIKernelProfileService",
+        "method": "getUserDetailInfo",
+        "score": 5
+      }
+    ]
+  },
+  {
+    "action": "send_friend_nudge",
+    "candidates": [
+      {
+        "className": "NodeIQQNTWrapperEngine",
+        "method": "onSendSSOReply",
+        "score": 1
+      },
+      {
+        "className": "NodeIKernelECDHService",
+        "method": "sendSSORequest",
+        "score": 1
+      },
+      {
+        "className": "NodeIKernelECDHService",
+        "method": "sendOIDBRequest",
+        "score": 1
+      }
+    ]
+  },
+  {
+    "action": "send_profile_like",
+    "candidates": [
+      {
+        "className": "NodeIQQNTWrapperSession",
+        "method": "getProfileLikeService",
+        "score": 5
+      },
+      {
+        "className": "NodeIKernelProfileLikeService",
+        "method": "addKernelProfileLikeListener",
+        "score": 5
+      },
+      {
+        "className": "NodeIKernelProfileLikeService",
+        "method": "removeKernelProfileLikeListener",
+        "score": 5
+      }
+    ]
+  },
+  {
+    "action": "get_group_info",
+    "candidates": [
+      {
+        "className": "NodeIKernelGroupService",
+        "method": "getSubGroupInfo",
+        "score": 9
+      },
+      {
+        "className": "NodeIKernelGroupService",
+        "method": "getGroupInfoForJoinGroup",
+        "score": 9
+      },
+      {
+        "className": "NodeIKernelGroupService",
+        "method": "miniAppGetGroupInfo",
+        "score": 9
+      }
+    ]
+  },
+  {
+    "action": "get_group_list",
+    "candidates": [
+      {
+        "className": "NodeIKernelCollectionService",
+        "method": "getCollectionCustomGroupList",
+        "score": 9
+      },
+      {
+        "className": "NodeIKernelGroupService",
+        "method": "getGroupList",
+        "score": 9
+      },
+      {
+        "className": "NodeIKernelLoginService",
+        "method": "registerUnitedConfigPushGroupList",
+        "score": 8
+      }
+    ]
+  },
+  {
+    "action": "get_group_member_info",
+    "candidates": [
+      {
+        "className": "NodeIKernelGroupService",
+        "method": "getGroupMemberLevelInfo",
+        "score": 10
+      },
+      {
+        "className": "NodeIKernelGroupService",
+        "method": "getMemberCommonInfo",
+        "score": 6
+      },
+      {
+        "className": "NodeIKernelGroupService",
+        "method": "getMemberExtInfo",
+        "score": 6
+      }
+    ]
+  },
+  {
+    "action": "get_group_member_list",
+    "candidates": [
+      {
+        "className": "NodeIKernelGuildService",
+        "method": "setGuildGroupMemberList",
+        "score": 9
+      },
+      {
+        "className": "NodeIKernelGroupService",
+        "method": "getGroupShutUpMemberList",
+        "score": 7
+      },
+      {
+        "className": "NodeIKernelPersonalAlbumService",
+        "method": "getAlbumMemberList",
+        "score": 6
+      }
+    ]
+  },
+  {
+    "action": "get_group_honor_info",
+    "candidates": [
+      {
+        "className": "NodeIKernelGroupService",
+        "method": "getGroupHonorList",
+        "score": 6
+      },
+      {
+        "className": "NodeIKernelGroupSchoolService",
+        "method": "getGroupSchoolTaskCheckInInfo",
+        "score": 3
+      },
+      {
+        "className": "NodeIKernelGroupSchoolService",
+        "method": "getGroupSchoolTaskUnCheckInInfo",
+        "score": 3
+      }
+    ]
+  },
+  {
+    "action": "get_group_system_msg",
+    "candidates": [
+      {
+        "className": "NodeIKernelGroupService",
+        "method": "fetchGroupNotify",
+        "score": 7
+      },
+      {
+        "className": "NodeIKernelGroupService",
+        "method": "clearGroupNotifyLocalUnreadCount",
+        "score": 7
+      },
+      {
+        "className": "NodeIQQNTWrapperSession",
+        "method": "getVasSystemUpdateService",
+        "score": 5
+      }
+    ]
+  },
+  {
+    "action": "get_essence_msg_list",
+    "candidates": [
+      {
+        "className": "NodeIKernelGroupService",
+        "method": "getSwitchStatusForEssenceMsg",
+        "score": 6
+      },
+      {
+        "className": "NodeIKernelGroupService",
+        "method": "getGroupLatestEssenceList",
+        "score": 6
+      },
+      {
+        "className": "NodeIKernelGroupService",
+        "method": "isEssenceMsg",
+        "score": 5
+      }
+    ]
+  },
+  {
+    "action": "send_group_notice",
+    "candidates": [
+      {
+        "className": "NodeIKernelGroupSchoolService",
+        "method": "getGroupSchoolNoticeList",
+        "score": 5
+      },
+      {
+        "className": "NodeIKernelGroupSchoolService",
+        "method": "getGroupSchoolNoticeDetail",
+        "score": 5
+      },
+      {
+        "className": "NodeIKernelGroupSchoolService",
+        "method": "publishGroupSchoolNotice",
+        "score": 5
+      }
+    ]
+  },
+  {
+    "action": "get_group_notice",
+    "candidates": [
+      {
+        "className": "NodeIKernelGroupSchoolService",
+        "method": "getGroupSchoolNoticeList",
+        "score": 6
+      },
+      {
+        "className": "NodeIKernelGroupSchoolService",
+        "method": "getGroupSchoolNoticeDetail",
+        "score": 6
+      },
+      {
+        "className": "NodeIKernelGroupSchoolService",
+        "method": "getGroupSchoolNoticeStatistic",
+        "score": 6
+      }
+    ]
+  },
+  {
+    "action": "delete_essence_msg",
+    "candidates": [
+      {
+        "className": "NodeIKernelGuildService",
+        "method": "deleteGuildEssence",
+        "score": 6
+      },
+      {
+        "className": "NodeIKernelGroupService",
+        "method": "getSwitchStatusForEssenceMsg",
+        "score": 5
+      },
+      {
+        "className": "NodeIKernelGroupService",
+        "method": "isEssenceMsg",
+        "score": 5
+      }
+    ]
+  },
+  {
+    "action": "set_essence_msg",
+    "candidates": [
+      {
+        "className": "NodeIKernelGroupService",
+        "method": "getSwitchStatusForEssenceMsg",
+        "score": 5
+      },
+      {
+        "className": "NodeIKernelGroupService",
+        "method": "isEssenceMsg",
+        "score": 5
+      },
+      {
+        "className": "NodeIKernelGroupService",
+        "method": "queryCachedEssenceMsg",
+        "score": 5
+      }
+    ]
+  },
+  {
+    "action": "get_group_at_all_remain",
+    "candidates": [
+      {
+        "className": "NodeIKernelGroupService",
+        "method": "getGroupRemainAtTimes",
+        "score": 7
+      },
+      {
+        "className": "NodeIKernelGuildService",
+        "method": "fetchRemainAtSetInfo",
+        "score": 5
+      },
+      {
+        "className": "NodeIKernelMsgService",
+        "method": "getFirstUnreadAtallMsg",
+        "score": 4
+      }
+    ]
+  },
+  {
+    "action": "set_group_name",
+    "candidates": [
+      {
+        "className": "NodeIKernelGroupService",
+        "method": "modifyGroupName",
+        "score": 8
+      },
+      {
+        "className": "NodeIKernelGuildMsgService",
+        "method": "setGroupGuildMsgRead",
+        "score": 2
+      },
+      {
+        "className": "NodeIKernelGuildMsgService",
+        "method": "setGroupGuildBubbleRead",
+        "score": 2
+      }
+    ]
+  },
+  {
+    "action": "set_group_card",
+    "candidates": [
+      {
+        "className": "NodeIKernelGroupService",
+        "method": "modifyMemberCardName",
+        "score": 7
+      },
+      {
+        "className": "NodeIKernelRobotService",
+        "method": "fetchRecommendRobotCard",
+        "score": 4
+      },
+      {
+        "className": "NodeIKernelRobotService",
+        "method": "getGuildRobotCardRecommend",
+        "score": 4
+      }
+    ]
+  },
+  {
+    "action": "set_group_special_title",
+    "candidates": [
+      {
+        "className": "NodeIKernelGuildMsgService",
+        "method": "setGroupGuildMsgRead",
+        "score": 2
+      },
+      {
+        "className": "NodeIKernelGuildMsgService",
+        "method": "setGroupGuildBubbleRead",
+        "score": 2
+      },
+      {
+        "className": "NodeIKernelGuildMsgService",
+        "method": "setGroupGuildFlag",
+        "score": 2
+      }
+    ]
+  },
+  {
+    "action": "set_group_ban",
+    "candidates": [
+      {
+        "className": "NodeIKernelGuildService",
+        "method": "setChannelBannedSpeak",
+        "score": 4
+      },
+      {
+        "className": "NodeIKernelGuildService",
+        "method": "setUserMuteSeatInGuild",
+        "score": 4
+      },
+      {
+        "className": "NodeIKernelGuildService",
+        "method": "setLiveChannelBannedUser",
+        "score": 4
+      }
+    ]
+  },
+  {
+    "action": "set_group_whole_ban",
+    "candidates": [
+      {
+        "className": "NodeIKernelGuildMsgService",
+        "method": "setGroupGuildMsgRead",
+        "score": 2
+      },
+      {
+        "className": "NodeIKernelGuildMsgService",
+        "method": "setGroupGuildBubbleRead",
+        "score": 2
+      },
+      {
+        "className": "NodeIKernelGuildMsgService",
+        "method": "setGroupGuildFlag",
+        "score": 2
+      }
+    ]
+  },
+  {
+    "action": "set_group_admin",
+    "candidates": [
+      {
+        "className": "NodeIKernelGuildService",
+        "method": "setGuildAdmin",
+        "score": 5
+      },
+      {
+        "className": "NodeIKernelGuildService",
+        "method": "setListenTogetherPlayVolumeByAdmin",
+        "score": 5
+      },
+      {
+        "className": "NodeIKernelGuildService",
+        "method": "fetchChannelAdminInfoList",
+        "score": 4
+      }
+    ]
+  },
+  {
+    "action": "set_group_leave",
+    "candidates": [
+      {
+        "className": "NodeIKernelGroupService",
+        "method": "quitGroup",
+        "score": 7
+      },
+      {
+        "className": "NodeIKernelGroupService",
+        "method": "quitGroupV2",
+        "score": 7
+      },
+      {
+        "className": "NodeIKernelGuildMsgService",
+        "method": "setGroupGuildMsgRead",
+        "score": 5
+      }
+    ]
+  },
+  {
+    "action": "set_group_kick",
+    "candidates": [
+      {
+        "className": "NodeIKernelGroupService",
+        "method": "kickMember",
+        "score": 4
+      },
+      {
+        "className": "NodeIKernelGroupService",
+        "method": "kickMemberV2",
+        "score": 4
+      },
+      {
+        "className": "NodeIKernelMsgService",
+        "method": "kickOffLine",
+        "score": 4
+      }
+    ]
+  },
+  {
+    "action": "set_group_portrait",
+    "candidates": [
+      {
+        "className": "NodeIKernelAvatarService",
+        "method": "getGroupPortraitPath",
+        "score": 5
+      },
+      {
+        "className": "NodeIKernelAvatarService",
+        "method": "forceDownloadGroupPortrait",
+        "score": 5
+      },
+      {
+        "className": "NodeIKernelGroupService",
+        "method": "getGroupPortrait",
+        "score": 5
+      }
+    ]
+  },
+  {
+    "action": "get_image",
+    "candidates": [
+      {
+        "className": "NodeIKernelProfileService",
+        "method": "getProfileQzonePicInfo",
+        "score": 7
+      },
+      {
+        "className": "NodeIKernelCollectionService",
+        "method": "downloadCollectionFileThumbPic",
+        "score": 6
+      },
+      {
+        "className": "NodeIKernelSkinService",
+        "method": "getThemeInfoFromImage",
+        "score": 5
+      }
+    ]
+  },
+  {
+    "action": "get_record",
+    "candidates": [
+      {
+        "className": "NodeIQQNTWrapperSession",
+        "method": "getProfileService",
+        "score": 4
+      },
+      {
+        "className": "NodeIQQNTWrapperSession",
+        "method": "getProfileLikeService",
+        "score": 4
+      },
+      {
+        "className": "NodeIQQNTWrapperSession",
+        "method": "getFileAssistantService",
+        "score": 4
+      }
+    ]
+  },
+  {
+    "action": "get_file",
+    "candidates": [
+      {
+        "className": "NodeIQQNTWrapperSession",
+        "method": "getFileAssistantService",
+        "score": 5
+      },
+      {
+        "className": "NodeIQQNTWrapperSession",
+        "method": "getFileBridgeHostService",
+        "score": 5
+      },
+      {
+        "className": "NodeIKernelFlashTransferService",
+        "method": "getFileSetList",
+        "score": 5
+      }
+    ]
+  },
+  {
+    "action": "get_group_file_system_info",
+    "candidates": [
+      {
+        "className": "NodeIKernelRichMediaService",
+        "method": "getGroupFileInfo",
+        "score": 7
+      },
+      {
+        "className": "NodeIKernelRichMediaService",
+        "method": "getGroupFileList",
+        "score": 6
+      },
+      {
+        "className": "NodeIKernelRichMediaService",
+        "method": "batchGetGroupFileCount",
+        "score": 6
+      }
+    ]
+  },
+  {
+    "action": "get_group_root_files",
+    "candidates": [
+      {
+        "className": "NodeIKernelRobotService",
+        "method": "getGroupRobotProfile",
+        "score": 5
+      },
+      {
+        "className": "NodeIKernelRichMediaService",
+        "method": "getGroupFileInfo",
+        "score": 5
+      },
+      {
+        "className": "NodeIKernelRichMediaService",
+        "method": "getGroupFileList",
+        "score": 5
+      }
+    ]
+  },
+  {
+    "action": "get_group_files_by_folder",
+    "candidates": [
+      {
+        "className": "NodeIKernelFlashTransferService",
+        "method": "getCompressedFileFolder",
+        "score": 5
+      },
+      {
+        "className": "NodeIKernelRobotService",
+        "method": "getGroupRobotProfile",
+        "score": 5
+      },
+      {
+        "className": "NodeIKernelFileBridgeClientService",
+        "method": "searchFolderForFiles",
+        "score": 5
+      }
+    ]
+  },
+  {
+    "action": "get_group_file_url",
+    "candidates": [
+      {
+        "className": "NodeIKernelFlashTransferService",
+        "method": "getFileThumbnailUrl",
+        "score": 6
+      },
+      {
+        "className": "NodeIKernelRichMediaService",
+        "method": "getGroupFileInfo",
+        "score": 6
+      },
+      {
+        "className": "NodeIKernelRichMediaService",
+        "method": "getGroupFileList",
+        "score": 6
+      }
+    ]
+  },
+  {
+    "action": "upload_group_file",
+    "candidates": [
+      {
+        "className": "NodeIKernelGuildFileTransferService",
+        "method": "createFileGroupUpload",
+        "score": 6
+      },
+      {
+        "className": "NodeIKernelGuildFileTransferService",
+        "method": "removeFileGroupUpload",
+        "score": 6
+      },
+      {
+        "className": "NodeIKernelGuildFileTransferService",
+        "method": "pauseFileGroupUpload",
+        "score": 6
+      }
+    ]
+  },
+  {
+    "action": "delete_group_file",
+    "candidates": [
+      {
+        "className": "NodeIKernelRichMediaService",
+        "method": "deleteGroupFile",
+        "score": 7
+      },
+      {
+        "className": "NodeIKernelSearchService",
+        "method": "deleteGroupHistoryFile",
+        "score": 7
+      },
+      {
+        "className": "NodeIKernelFileAssistantService",
+        "method": "deleteFile",
+        "score": 6
+      }
+    ]
+  },
+  {
+    "action": "create_group_file_folder",
+    "candidates": [
+      {
+        "className": "NodeIKernelGuildFileTransferService",
+        "method": "createFileGroupUpload",
+        "score": 9
+      },
+      {
+        "className": "NodeIKernelFlashTransferService",
+        "method": "getCompressedFileFolder",
+        "score": 8
+      },
+      {
+        "className": "NodeQQNTWrapperUtil",
+        "method": "setCreateThumbailSupportedFileExtensions",
+        "score": 8
+      }
+    ]
+  },
+  {
+    "action": "delete_group_file_folder",
+    "candidates": [
+      {
+        "className": "NodeIKernelRichMediaService",
+        "method": "deleteGroupFolder",
+        "score": 7
+      },
+      {
+        "className": "NodeIKernelRichMediaService",
+        "method": "deleteGroupFile",
+        "score": 7
+      },
+      {
+        "className": "NodeIKernelSearchService",
+        "method": "deleteGroupHistoryFile",
+        "score": 7
+      }
+    ]
+  },
+  {
+    "action": "upload_private_file",
+    "candidates": [
+      {
+        "className": "NodeIKernelFlashTransferService",
+        "method": "addFileSetUploadListener",
+        "score": 5
+      },
+      {
+        "className": "NodeIKernelFlashTransferService",
+        "method": "removeFileSetUploadListener",
+        "score": 5
+      },
+      {
+        "className": "NodeIKernelFlashTransferService",
+        "method": "startFileSetUpload",
+        "score": 5
+      }
+    ]
+  },
+  {
+    "action": "download_file",
+    "candidates": [
+      {
+        "className": "NodeIKernelFlashTransferService",
+        "method": "setFileSetDownloadDir",
+        "score": 5
+      },
+      {
+        "className": "NodeIKernelFlashTransferService",
+        "method": "getFileSetDownloadDir",
+        "score": 5
+      },
+      {
+        "className": "NodeIKernelFlashTransferService",
+        "method": "addFileSetDownloadListener",
+        "score": 5
+      }
+    ]
+  },
+  {
+    "action": "set_friend_add_request",
+    "candidates": [
+      {
+        "className": "NodeIKernelAddBuddyService",
+        "method": "getAddBuddyRequestTag",
+        "score": 5
+      },
+      {
+        "className": "NodeIKernelBuddyService",
+        "method": "approvalFriendRequest",
+        "score": 5
+      },
+      {
+        "className": "NodeIQQNTWrapperSession",
+        "method": "getAddBuddyService",
+        "score": 4
+      }
+    ]
+  },
+  {
+    "action": "set_group_add_request",
+    "candidates": [
+      {
+        "className": "NodeIKernelAVSDKService",
+        "method": "startGroupVideoCmdRequestFromAVSDK",
+        "score": 5
+      },
+      {
+        "className": "NodeIKernelGroupService",
+        "method": "getJoinGroupNoVerifyFlag",
+        "score": 4
+      },
+      {
+        "className": "NodeIKernelGroupService",
+        "method": "reqToJoinGroup",
+        "score": 4
+      }
+    ]
+  },
+  {
+    "action": "get_group_msg_history",
+    "candidates": [
+      {
+        "className": "NodeIQQNTWrapperSession",
+        "method": "getMsgService",
+        "score": 5
+      },
+      {
+        "className": "NodeIKernelMsgService",
+        "method": "getMsgSetting",
+        "score": 5
+      },
+      {
+        "className": "NodeIKernelMsgService",
+        "method": "getMsgsWithMsgTimeAndClientSeqForC2C",
+        "score": 5
+      }
+    ]
+  },
+  {
+    "action": "get_friend_msg_history",
+    "candidates": [
+      {
+        "className": "NodeIQQNTWrapperSession",
+        "method": "getMsgService",
+        "score": 5
+      },
+      {
+        "className": "NodeIKernelMsgService",
+        "method": "getMsgSetting",
+        "score": 5
+      },
+      {
+        "className": "NodeIKernelMsgService",
+        "method": "getMsgsWithMsgTimeAndClientSeqForC2C",
+        "score": 5
+      }
+    ]
+  },
+  {
+    "action": "get_recent_contact",
+    "candidates": [
+      {
+        "className": "NodeIQQNTWrapperSession",
+        "method": "getRecentContactService",
+        "score": 9
+      },
+      {
+        "className": "NodeIKernelRecentContactService",
+        "method": "getRecentContactList",
+        "score": 9
+      },
+      {
+        "className": "NodeIKernelRecentContactService",
+        "method": "getRecentContactListSync",
+        "score": 9
+      }
+    ]
+  },
+  {
+    "action": "send_poke",
+    "candidates": [
+      {
+        "className": "NodeIQQNTWrapperEngine",
+        "method": "onSendSSOReply",
+        "score": 1
+      },
+      {
+        "className": "NodeIKernelECDHService",
+        "method": "sendSSORequest",
+        "score": 1
+      },
+      {
+        "className": "NodeIKernelECDHService",
+        "method": "sendOIDBRequest",
+        "score": 1
+      }
+    ]
+  },
+  {
+    "action": "friend_poke",
+    "candidates": [
+      {
+        "className": "NodeIKernelRobotService",
+        "method": "addFriend",
+        "score": 1
+      },
+      {
+        "className": "NodeIKernelRobotService",
+        "method": "removeFriend",
+        "score": 1
+      },
+      {
+        "className": "NodeIKernelBuddyService",
+        "method": "approvalFriendRequest",
+        "score": 1
+      }
+    ]
+  },
+  {
+    "action": "group_poke",
+    "candidates": [
+      {
+        "className": "NodeIKernelLoginService",
+        "method": "registerUnitedConfigPushGroupList",
+        "score": 1
+      },
+      {
+        "className": "NodeIQQNTWrapperSession",
+        "method": "getGroupService",
+        "score": 1
+      },
+      {
+        "className": "NodeIQQNTWrapperSession",
+        "method": "getGroupTabService",
+        "score": 1
+      }
+    ]
+  },
+  {
+    "action": "get_robot_uin_range",
+    "candidates": [
+      {
+        "className": "NodeIKernelRobotService",
+        "method": "getRobotUinRange",
+        "score": 7
+      },
+      {
+        "className": "NodeIKernelRobotService",
+        "method": "getRobotFriendsFromCacheWithUin",
+        "score": 6
+      },
+      {
+        "className": "NodeIQQNTWrapperSession",
+        "method": "getRobotService",
+        "score": 5
+      }
+    ]
+  },
+  {
+    "action": "set_online_status",
+    "candidates": [
+      {
+        "className": "NodeIKernelOnlineStatusService",
+        "method": "setOnlineStatusLiteBusinessSwitch",
+        "score": 6
+      },
+      {
+        "className": "NodeIQQNTWrapperSession",
+        "method": "setOnMsfStatusChanged",
+        "score": 5
+      },
+      {
+        "className": "NodeIQQNTWrapperSession",
+        "method": "getOnlineStatusService",
+        "score": 5
+      }
+    ]
+  },
+  {
+    "action": "get_profile_like",
+    "candidates": [
+      {
+        "className": "NodeIQQNTWrapperSession",
+        "method": "getProfileLikeService",
+        "score": 6
+      },
+      {
+        "className": "NodeIKernelProfileLikeService",
+        "method": "getBuddyProfileLike",
+        "score": 6
+      },
+      {
+        "className": "NodeIKernelProfileLikeService",
+        "method": "getProfileLikeScidResourceInfo",
+        "score": 6
+      }
+    ]
+  },
+  {
+    "action": "set_input_status",
+    "candidates": [
+      {
+        "className": "NodeIKernelMsgService",
+        "method": "sendShowInputStatusReq",
+        "score": 5
+      },
+      {
+        "className": "NodeIOPSafePwdEdit",
+        "method": "SetInputPos",
+        "score": 2
+      },
+      {
+        "className": "NodeIQQNTWrapperSession",
+        "method": "setOnMsfStatusChanged",
+        "score": 2
+      }
+    ]
+  },
+  {
+    "action": "get_group_info_ex",
+    "candidates": [
+      {
+        "className": "NodeIKernelGroupSchoolService",
+        "method": "getGroupSchoolTaskCheckInInfo",
+        "score": 6
+      },
+      {
+        "className": "NodeIKernelGroupSchoolService",
+        "method": "getGroupSchoolTaskUnCheckInInfo",
+        "score": 6
+      },
+      {
+        "className": "NodeIKernelGroupSchoolService",
+        "method": "getGroupSchoolToolboxInfo",
+        "score": 6
+      }
+    ]
+  },
+  {
+    "action": "delete_friend",
+    "candidates": [
+      {
+        "className": "NodeIKernelLoginService",
+        "method": "deleteLoginInfo",
+        "score": 2
+      },
+      {
+        "className": "NodeIBatchUploadManager",
+        "method": "deleteCachedSession",
+        "score": 2
+      },
+      {
+        "className": "NodeIQQEmailService",
+        "method": "deleteEmail",
+        "score": 2
+      }
+    ]
+  },
+  {
+    "action": "get_unidirectional_friend_list",
+    "candidates": [
+      {
+        "className": "NodeIKernelBuddyService",
+        "method": "getAddFriendBlockedList",
+        "score": 3
+      },
+      {
+        "className": "NodeIKernelLoginService",
+        "method": "getLoginList",
+        "score": 2
+      },
+      {
+        "className": "NodeIKernelFlashTransferService",
+        "method": "getFileSetList",
+        "score": 2
+      }
+    ]
+  },
+  {
+    "action": "get_group_shut_list",
+    "candidates": [
+      {
+        "className": "NodeIKernelGroupService",
+        "method": "getGroupShutUpMemberList",
+        "score": 7
+      },
+      {
+        "className": "NodeIKernelGroupService",
+        "method": "setGroupShutUp",
+        "score": 5
+      },
+      {
+        "className": "NodeIKernelGroupService",
+        "method": "setMemberShutUp",
+        "score": 4
+      }
+    ]
+  },
+  {
+    "action": "get_group_ignore_add_request",
+    "candidates": [
+      {
+        "className": "NodeIKernelAddBuddyService",
+        "method": "getAddBuddyRequestTag",
+        "score": 6
+      },
+      {
+        "className": "NodeIKernelAVSDKService",
+        "method": "startGroupVideoCmdRequestFromAVSDK",
+        "score": 5
+      },
+      {
+        "className": "NodeIQQNTWrapperSession",
+        "method": "onDispatchRequestReply",
+        "score": 4
+      }
+    ]
+  },
+  {
+    "action": "get_group_ignored_notifies",
+    "candidates": [
+      {
+        "className": "NodeIKernelGroupService",
+        "method": "fetchGroupNotify",
+        "score": 4
+      },
+      {
+        "className": "NodeIKernelGroupService",
+        "method": "clearGroupNotifyLocalUnreadCount",
+        "score": 4
+      },
+      {
+        "className": "NodeIKernelGroupService",
+        "method": "getWxNotifyStatus",
+        "score": 4
+      }
+    ]
+  },
+  {
+    "action": "set_group_add_option",
+    "candidates": [
+      {
+        "className": "NodeIKernelGuildService",
+        "method": "setAddGuildOption",
+        "score": 6
+      },
+      {
+        "className": "NodeIKernelMsgBackupService",
+        "method": "setMsgBackupDataHandlingOption",
+        "score": 5
+      },
+      {
+        "className": "NodeIKernelGuildService",
+        "method": "addGuildWithOption",
+        "score": 5
+      }
+    ]
+  },
+  {
+    "action": "get_group_detail_info",
+    "candidates": [
+      {
+        "className": "NodeIKernelGroupService",
+        "method": "getGroupDetailInfo",
+        "score": 7
+      },
+      {
+        "className": "NodeIKernelGroupService",
+        "method": "getGroupDetailInfoForMqq",
+        "score": 7
+      },
+      {
+        "className": "NodeIKernelGroupService",
+        "method": "getGroupDetailInfoByFilter",
+        "score": 7
+      }
+    ]
+  },
+  {
+    "action": "set_qq_profile",
+    "candidates": [
+      {
+        "className": "NodeIKernelProfileLikeService",
+        "method": "setBuddyProfileLike",
+        "score": 5
+      },
+      {
+        "className": "NodeIKernelGuildService",
+        "method": "setGuildProfile",
+        "score": 5
+      },
+      {
+        "className": "NodeIKernelGuildService",
+        "method": "setMyProfileShowTypeSwitch",
+        "score": 5
+      }
+    ]
+  },
+  {
+    "action": "set_qq_avatar",
+    "candidates": [
+      {
+        "className": "NodeIQQNTWrapperSession",
+        "method": "getAvatarService",
+        "score": 4
+      },
+      {
+        "className": "NodeIKernelRobotService",
+        "method": "aiGenAvatar",
+        "score": 4
+      },
+      {
+        "className": "NodeIKernelAvatarService",
+        "method": "addAvatarListener",
+        "score": 4
+      }
+    ]
+  },
+  {
+    "action": "get_online_clients",
+    "candidates": [
+      {
+        "className": "NodeIKernelMsgService",
+        "method": "getOnLineDev",
+        "score": 4
+      },
+      {
+        "className": "NodeIQQNTWrapperSession",
+        "method": "getOnlineStatusService",
+        "score": 2
+      },
+      {
+        "className": "NodeIKernelMsgService",
+        "method": "getOnlineStatusSmallIconBasePath",
+        "score": 2
+      }
+    ]
+  }
+]
